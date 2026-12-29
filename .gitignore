@@ -1,0 +1,19 @@
+# Kredensial & kunci
+.my.cnf
+*.cnf
+*.key
+*.pem
+id_ed25519
+id_rsa
+*.env
+
+# Backup & dump
+*.sql
+*.sql.gz
+*.bak
+
+# Sementara & OS
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
