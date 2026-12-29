@@ -1,0 +1,7 @@
+@	IN	NS	16602.local.
+@	IN	A	192.168.16.62
+www	IN	A	192.168.16.62
+admin	IN	A	192.168.16.62
+mail	IN	A	192.168.16.62
+webmail	IN	A	192.168.16.62
+@	IN	MX  10	mail.16602.local.

@@ -1,0 +1,6 @@
+Variable_name	Value
+bind_address	127.0.0.1
+character_set_server	utf8mb4
+collation_server	utf8mb4_uca1400_ai_ci
+datadir	/var/lib/mariadb/
+port	3306

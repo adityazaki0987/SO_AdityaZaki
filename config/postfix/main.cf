@@ -1,0 +1,7 @@
+myhostname = mail.16602.local
+mydomain = latihan.local
+myorigin = latihan.local
+mydestination = latihan.local, localhost.localdomain, localhost
+inet_interfaces = all
+inet_protocols = all
+home_mailbox = Maildir/

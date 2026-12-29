@@ -1,0 +1,8 @@
+zone "16602.local" {
+    type master;
+    file "/etc/bind/db.16602";
+};
+zone "16.168.192.in-addr.arpa" {
+        type master;
+        file "/etc/bind/db.192";
+};
