@@ -1,0 +1,4 @@
+- SSH Key: id_ed25519 terpasang di ~/.ssh/authorized_keys
+- MariaDB non-interaktif: ~/.my.cnf (chmod 600)
+- Integritas backup: gzip -t valid, CHECKSUM TABLE 4048866532, COUNT(*) 3 baris
+- Pembersihan: test_restore_uts dihapus setelah verifikasi
